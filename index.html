@@ -3,46 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>面談録音 サポート</title>
+<title>面談録音 — 面談の録音から、モニタリング報告書の下書きまで</title>
+<meta name="description" content="相談支援専門員のためのiPhoneアプリとWindowsソフト。面談をiPhoneで録音すると、事業所のPCが文字起こしし、事業所のExcelの報告書に下書きを書き込みます。">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<h1>面談録音 サポート</h1>
-<p class="sub">iPhoneアプリ「面談録音」の使い方と、お問い合わせ先です。</p>
-<nav><a href="privacy.html">プライバシーポリシー</a></nav>
+<header class="site-head"><div class="in"><a class="brand" href="./">面談録音</a><nav><a href="./" aria-current="page">トップ</a><a href="guide/">使い方</a><a href="pc/">PCソフトのダウンロード</a><a href="#price">料金</a><a href="#contact">お問い合わせ</a></nav></div></header>
+<main class="wide">
 
-<h2>どんなアプリか</h2>
-<p>面談の会話をiPhoneで録音し、事業所のPCへ自動で送るアプリです。録音を止めるだけで送信まで終わります。録音は、使う人が設定した事業所のPCにだけ送られ、開発元には届きません。</p>
+<section class="hero">
+<h1>面談の録音から、<br>モニタリング報告書の下書きまで。</h1>
+<p class="lead">相談支援専門員のための、iPhoneアプリ「面談録音」とWindowsソフト「面談録音 PC」です。面談をiPhoneで録音して止めると、事業所のPCが文字起こしし、だれの面談かを判定して、事業所のExcelの報告書に下書きを書き込みます。</p>
+<div class="cta">
+<a class="button" href="#price">料金を見る</a>
+<a class="button secondary" href="guide/">使い方を見る</a>
+</div>
+<p class="note">iPhoneアプリは App Store で公開の準備をしています。公開後、このページに入手先を載せます。</p>
+</section>
 
-<h2>使うために必要なもの</h2>
+<h2>しくみ</h2>
+<div class="flow">
+<div class="card"><span class="num">1</span><h3>iPhoneで録音</h3><p>利用者を選んで録音を始めます。画面を消してポケットに入れても録音は続きます。</p></div>
+<div class="card"><span class="num">2</span><h3>事業所のPCに自動で送信</h3><p>録音を止めると、事業所のWi-Fiを通ってPCに届きます。外で録った録音は、Wi-Fiに戻ると自動で送られます。</p></div>
+<div class="card"><span class="num">3</span><h3>PCが報告書の下書きを作成</h3><p>PCが文字起こしと要約をして、利用者の報告書（Excel）に下書きを書き込みます。</p></div>
+</div>
+
+<h2>できること</h2>
+
+<div class="feature">
+<div>
+<h3>だれの面談かを、PCが判定します</h3>
+<p>会話の中の名前や、計画書の内容と照らし合わせて、だれの面談かを判定します。はっきりしないときは止まって、候補を出して待ちます。選び直した結果は覚えて、次の判定に使います。</p>
+</div>
+<figure><img src="img/pc-candidates.webp" alt="面談録音 PC の録音の画面。だれの面談か分からなかった録音に、候補の利用者が2人表示されている" loading="lazy" width="1180" height="712"><figcaption>画面はデモです。名前は架空のものです。</figcaption></figure>
+</div>
+
+<div class="feature">
+<div>
+<h3>事業所のExcelの様式に、そのまま書き込みます</h3>
+<p>いま使っている計画書と報告書のExcelを、そのまま使います。計画書のニーズごとに、今回の面談の内容を下書きします。「確認してから書き込む」設定にすると、文章を確認・修正してから書き込めます。</p>
+<p>書き込んだあとでも「取り消してやり直す」で書き込む前に戻せます。</p>
+</div>
+<figure><img src="img/pc-draft.webp" alt="面談録音 PC の下書きの画面。計画書のニーズごとに今回の記録の下書きが並び、文章を直せる" loading="lazy" width="1180" height="712"><figcaption>画面はデモです。名前は架空のものです。</figcaption></figure>
+</div>
+
+<div class="feature">
+<div>
+<h3>はじめてでも、画面の手順どおりに設定できます</h3>
+<p>PCソフトをインストールするとQRコードが表示され、iPhoneで読み取るだけで接続できます。初期設定は6つの手順で、10分ほどで終わります。iPhoneの画面にも、次にやることが1つずつ表示されます。</p>
+<p>OpenAIのAPIキーの登録は、画像つきの手順書をソフトの中で開けます。</p>
+</div>
+<figure><img src="img/pc-setup-qr.webp" alt="面談録音 PC の初期設定の最初の画面。QRコードと、iPhoneで読み取る3つの手順が表示されている" loading="lazy" width="1180" height="712"><figcaption>初期設定の最初の画面（デモ）。</figcaption></figure>
+</div>
+
+<div class="feature">
+<div>
+<h3>状態がひと目で分かります</h3>
+<p>ホームに、受信できる状態か、確認が必要な録音があるかを表示します。ウィンドウを閉じても、ソフトは動き続けて録音を受信します。</p>
+</div>
+<figure><img src="img/pc-home.webp" alt="面談録音 PC のホーム画面。録音を受信できる状態と、新しい録音の一覧が表示されている" loading="lazy" width="1180" height="712"><figcaption>画面はデモです。名前は架空のものです。</figcaption></figure>
+</div>
+
+<h3>そのほかの機能</h3>
+<ul>
+<li>1台のPCに、複数のiPhoneを接続できます（月額プランはiPhone 1台ごと）。</li>
+<li>録音と記録の保存先、自動で削除するまでの日数、ごみ箱に残す期間を選べます。</li>
+<li>利用者ごとに同意の有無を記録し、同意書のひな形を印刷できます。</li>
+<li>PCの起動時に自動で起動します。新しい版はソフトの中から更新できます。</li>
+<li>「インターネット経由の受信」をオンにすると、事業所のWi-Fiにいないときも録音を受信できます（事業所で中継サーバーの用意が必要です）。</li>
+<li>使い方、接続できないとき、よくある質問などのヘルプを、ソフトの中でいつでも開けます。</li>
+</ul>
+
+<h2>録音の行き先</h2>
+<ol>
+<li>録音は、iPhoneから事業所のPCへ送信されます。開発元は、録音、利用者の名前、文字起こしの文章、報告書を受け取りません。</li>
+<li>文字起こしと下書きの作成のときに、PCから OpenAI（米国）の API へ、音声と文章が送信されます。送信には、事業所が登録した OpenAI の APIキーを使います。</li>
+<li>報告書は、事業所のPCにあるExcelのファイルに書き込まれます。</li>
+</ol>
+<p>くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。面談の相手の方には、録音とAIの利用を前もって説明し、同意を得てからご利用ください。</p>
+
+<h2 id="price">料金</h2>
+<div class="price">
+<span class="free">はじめの1か月は無料</span>
+<p class="amount">月額 5,000円 <small>（税込）／ iPhone 1台</small></p>
+<p>PCソフト「面談録音 PC」の利用料を含みます。<br>お支払いは App Store（Apple Account）で行います。</p>
+</div>
+<table class="plain">
+<tr><th>ソフトの利用料</th><td>iPhone 1台ごとの月額料金です。iPhoneアプリ「面談録音」から登録します。1か月ごとに自動更新され、いつでも解約できます。無料期間の終了の24時間前までに解約すると、料金はかかりません。</td></tr>
+<tr><th>API利用料（OpenAI）</th><td>文字起こしと報告書の作成には、OpenAIのAPI利用料がかかります。月額プランには含まれず、APIキーの契約者が使用量に応じてOpenAIに直接支払います。</td></tr>
+<tr><th>解約</th><td>iPhoneの「設定」→ 自分の名前 →「サブスクリプション」から、いつでもできます。</td></tr>
+</table>
+
+<h2>必要なもの</h2>
 <ul>
 <li>iPhone（iOS 16 以降）</li>
-<li>事業所のPC（Windows）と、PCソフト「面談録音 PC」（<a href="pc/">入れ方</a>）</li>
+<li>事業所のPC（Windows 10 または Windows 11）</li>
+<li>Microsoft Excel（報告書の様式への書き込みに使います）</li>
+<li>事業所のWi-Fi（iPhoneとPCを同じWi-Fiに接続します）</li>
+<li>OpenAIのアカウントとAPIキー（登録の手順は、PCソフトの中の手順書で案内します）</li>
 </ul>
-<p>PCがなくても、アプリの最初の画面の「デモで試す」から、録音から送信までの流れを試せます。デモの録音は、iPhoneの外へは送られません。</p>
 
-<h2>はじめの設定</h2>
-<ol>
-<li>事業所のPCに、PCソフト「面談録音 PC」を入れます。入れ方は<a href="pc/">「面談録音 PC を入れる」</a>のページにあります。</li>
-<li>入れ終わると、PCの画面にQRコードが出ます。</li>
-<li>iPhoneの「面談録音」で「QRコードを読み取る」を押し、PCの画面のQRコードを写します。</li>
+<h2>はじめるまでの流れ</h2>
+<ol class="steps">
+<li><strong>iPhoneに「面談録音」をインストールし、月額プランに登録します。</strong><br>はじめの1か月は無料です。</li>
+<li><strong>事業所のPCに「面談録音 PC」をインストールします。</strong><br>アプリが<a href="pc/">ダウンロードのページ</a>を案内します。「自分に送信」でPCにリンクを送ると、PCで開くだけでダウンロードが始まります。</li>
+<li><strong>PCに表示されたQRコードを、iPhoneで読み取ります。</strong></li>
+<li><strong>PCの画面の手順どおりに、初期設定を進めます。</strong><br>OpenAIのAPIキー、利用者のフォルダ、報告書の様式、保存先を設定し、テスト録音をして完了です。</li>
 </ol>
-<p>アプリをはじめて開くと、この手順が1つずつ画面に出ます。</p>
+<p><a href="guide/">くわしい使い方と利用手順</a></p>
 
 <h2>よくある質問</h2>
-<p><strong>録音が送られないときは？</strong><br>
-送信できなかった録音はiPhoneに残り、PCにつながったときに続きから送られます。アプリの「設定」の「PCにつながるか確かめる」で、PCとつながっているかを確かめてください。PCの電源が入っていて、受信ソフトが動いている必要があります。</p>
-<p><strong>画面を消しても録音は続きますか？</strong><br>
-はい。録音中は、画面を消してポケットに入れても録音が続きます。</p>
-<p><strong>送った録音はiPhoneに残りますか？</strong><br>
-PCに送り終えた録音は、7日後にiPhoneから自動で消えます。</p>
+<details class="faq"><summary>PCがなくても試せますか？</summary><p>iPhoneアプリの最初の画面の「デモで試す」から、録音から送信までの流れを試せます。デモの録音は、iPhoneの外へは送信されません。</p></details>
+<details class="faq"><summary>録音はAIの学習に使われますか？</summary><p>OpenAI社は、このソフトが使っている方法（API）で送られた内容を、初期設定ではAIの学習に使わないとしています。不正利用の監視のために、最長30日保存されることがあります。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></details>
+<details class="faq"><summary>録音が送信されないときは？</summary><p>送信できなかった録音はiPhoneに保存され、PCに接続できたときに続きから送信されます。PCの電源が入っていて、「面談録音 PC」が起動している必要があります。<a href="guide/#trouble">接続できないとき</a>もご覧ください。</p></details>
+<details class="faq"><summary>だれの面談かを間違えたときは？</summary><p>PCの「録音」でその録音を開き、「取り消してやり直す」を押します。報告書は書き込む前に戻り、正しい利用者を選ぶと作り直します。</p></details>
+<details class="faq"><summary>iPhoneを買い替えたときは？</summary><p>月額プランは、同じ Apple Account でサインインした新しいiPhoneで、そのまま使えます。PCの「設定」で古いiPhoneの登録を解除し、新しいiPhoneでQRコードを読み取ってください。</p></details>
+<details class="faq"><summary>いま使っている計画書や報告書のExcelは使えますか？</summary><p>使えます。初期設定で利用者のフォルダを選ぶと、計画書と報告書を読み込みます。報告書のどこに書き込むかは、初期設定の「報告書の様式」で確認・設定します。</p></details>
+<p><a href="guide/#faq">よくある質問をもっと見る</a></p>
 
-<h2>お問い合わせ</h2>
+<h2 id="contact">お問い合わせ</h2>
 <p>メール：<a href="mailto:contact.yoshi9@gmail.com">contact.yoshi9@gmail.com</a></p>
-<p>録音の内容や、利用者の名前などの個人の情報は、メールに書かないでください。</p>
+<p>録音の内容や、利用者の名前などの個人情報は、メールに記載しないでください。</p>
 
-<footer>面談録音</footer>
+<footer><a href="privacy.html">プライバシーポリシー</a>　<a href="legal.html">特定商取引法に基づく表記</a><br>面談録音</footer>
 </main>
 </body>
 </html>

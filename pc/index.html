@@ -3,24 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>面談録音 PC を入れる</title>
+<title>面談録音 PC のダウンロード</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+<header class="site-head"><div class="in"><a class="brand" href="../">面談録音</a><nav><a href="../">トップ</a><a href="../guide/">使い方</a><a href="./" aria-current="page">PCソフトのダウンロード</a><a href="../#price">料金</a><a href="../#contact">お問い合わせ</a></nav></div></header>
 <main>
-<h1>面談録音 PC を入れる</h1>
-<p class="sub">iPhoneアプリ「面談録音」の録音を受け取り、報告書の下書きを作る、Windows用のソフトです。無料で入れられます。</p>
+<h1>面談録音 PC のダウンロード</h1>
+<p class="sub">iPhoneアプリ「面談録音」の録音を受信して、報告書の下書きを作成する、Windows用のソフトです。iPhoneアプリ「面談録音」で月額プランに登録したiPhoneと接続して使います。ダウンロードとインストールに料金はかかりません。</p>
 
 <div class="download">
 <a class="button disabled" aria-disabled="true">ダウンロード（準備中）</a>
 <p class="note">いま公開の準備をしています。公開すると、このボタンからダウンロードできるようになります。</p>
+<p class="started" id="dl-note" role="status" hidden></p>
 </div>
 
-<h2>入れ方</h2>
+<h2>インストール手順</h2>
 <ol class="steps">
 <li><strong>上の「ダウンロード」を押します。</strong><br>事業所のPC（Windows）で、このページを開いて押してください。
 <div class="shot">
-<p class="shot-title">「一般的にダウンロードされていません」と出たら</p>
+<p class="shot-title">「一般的にダウンロードされていません」と表示されたら</p>
 <div class="win edge">
 <p>MendanPC-Setup….exe は一般的にダウンロードされていません。　<span class="press"><span class="n">1</span>…</span></p>
 <p class="menu"><span class="press"><span class="n">2</span>保存</span></p>
@@ -28,44 +30,68 @@
 <div class="win edge">
 <p><span class="press"><span class="n">3</span>詳細表示</span>　<span class="press"><span class="n">4</span>保持する</span></p>
 </div>
-<p class="shot-note">ブラウザー（Microsoft Edge）の右上に出ます。ファイルの名前にマウスを合わせて「…」を押し、「保存」→「詳細表示」→「保持する」の順に押します。</p>
+<p class="shot-note">ブラウザー（Microsoft Edge）の右上に表示されます。ファイル名にマウスを合わせて「…」を押し、「保存」「詳細表示」「保持する」の順に押します。</p>
 </div>
 </li>
 <li><strong>ダウンロードしたファイルを開きます。</strong><br>ブラウザーの右上の「ファイルを開く」を押すか、「ダウンロード」フォルダーの中の MendanPC-Setup をダブルクリックします。
 <div class="shot">
-<p class="shot-title">青い画面「Windows によって PC が保護されました」が出たら</p>
+<p class="shot-title">青い画面「Windows によって PC が保護されました」が表示されたら</p>
 <div class="win blue">
 <p class="head">Windows によって PC が保護されました</p>
 <p><span class="press"><span class="n">1</span><u>詳細情報</u></span></p>
 <p class="buttons"><span class="press"><span class="n">2</span><span class="btnlike">実行</span></span>　<span class="btnlike">実行しない</span></p>
 </div>
-<p class="shot-note">はじめは「実行」のボタンがありません。「詳細情報」を押すと出てくるので、「実行」を押します。</p>
+<p class="shot-note">最初は「実行」のボタンがありません。「詳細情報」を押すと表示されるので、「実行」を押します。</p>
 </div>
 </li>
-<li><strong>「インストール」を押します。</strong><br>押すのはこのボタン1つです。1分ほどで入れ終わり、「面談録音 PC」が自動で開きます。</li>
-<li><strong>PCの画面にQRコードが出ます。</strong><br>はじめに「受け取れるようにする」のボタンが出たときは、それを押し、Windowsの確認には「はい」を押します。iPhoneからの録音を、このPCで受け取れるようにするためのものです。</li>
-<li><strong>iPhoneでQRコードを読み取ります。</strong><br>iPhoneの「面談録音」で「QRコードを読み取る」を押し、PCの画面のQRコードを写します。これでiPhoneとPCがつながります。</li>
+<li><strong>「インストール」を押します。</strong><br>押すのはこのボタン1つです。1分ほどでインストールが完了し、「面談録音 PC」が自動で起動します。</li>
+<li><strong>PCの画面にQRコードが表示されます。</strong><br>最初に「受信を許可」のボタンが表示されたときは、それを押し、Windowsの確認には「はい」を押します。iPhoneからの録音を、このPCで受信するための設定です。</li>
+<li><strong>iPhoneでQRコードを読み取ります。</strong><br>iPhoneの「面談録音」で「QRコードを読み取る」を押し、PCの画面のQRコードを読み取ります。これでiPhoneとPCが接続されます。</li>
 </ol>
-<p>つながったあとの準備（OpenAI のキーの登録など）は、PCの画面とiPhoneの画面に、次にやることが1つずつ出ます。</p>
-<p class="note">上の2つの確認は、公開して間もないソフトにWindowsが出すものです。このページのボタンからダウンロードしたファイルであれば、そのまま進めてください。</p>
+<p>接続後の初期設定（OpenAI の APIキーの登録など）は、PCの画面とiPhoneの画面に、次の手順が1つずつ表示されます。</p>
+<p class="note">上の2つの確認は、公開して間もないソフトにWindowsが表示するものです。このページのボタンからダウンロードしたファイルであれば、そのまま進めてください。</p>
 
-<h2>使えるPC</h2>
+<h2>動作環境</h2>
 <ul>
 <li>Windows 10 または Windows 11</li>
-<li>Microsoft Excel が入っていること（報告書の様式に書き込むために使います）</li>
-<li>iPhoneと同じWi-Fiにつながっていること</li>
+<li>Microsoft Excel がインストールされていること（報告書の様式への書き込みに使用します）</li>
+<li>事業所のWi-Fiに接続されていること（iPhoneと同じWi-Fi）</li>
 </ul>
 
 <h2>うまくいかないとき</h2>
-<p><strong>iPhoneでQRコードを読み取っても、つながらない</strong><br>
-iPhoneがPCと同じWi-Fiにつながっているかを確かめてください。モバイル通信や、来客用のWi-Fiではつながりません。iPhoneの「設定」で、「面談録音」の「ローカルネットワーク」がオンになっているかも確かめてください。</p>
-<p><strong>PCの画面にQRコードが出ていない</strong><br>
-PCのデスクトップにある「面談録音 PC」を開いてください。前につないだことのあるPCでは、「設定」の「QRコードを表示」を押すと出ます。</p>
-<p><strong>PCの画面に「録音を受け取れません」と出ている</strong><br>
-「受け取れるようにする」を押し、Windowsの確認には「はい」を押してください。</p>
+<p><strong>iPhoneでQRコードを読み取っても、接続できない</strong><br>
+iPhoneがPCと同じWi-Fiに接続されているかを確認してください。来客用など、別のWi-Fiでは接続できません（PCソフトで「インターネット経由の受信」をオンにしている場合を除きます）。iPhoneの「設定」で、「面談録音」の「ローカルネットワーク」がオンになっているかも確認してください。</p>
+<p><strong>PCの画面にQRコードが表示されていない</strong><br>
+PCのデスクトップにある「面談録音 PC」を起動してください。以前に接続したことのあるPCでは、「設定」の「QRコードを表示」を押すと表示されます。</p>
+<p><strong>PCの画面に、録音を受信できないと表示されている</strong><br>
+「受信を許可」を押し、Windowsの確認には「はい」を押してください。</p>
 
-<nav><a href="../">サポートのページへ</a>　<a href="../privacy.html">プライバシーポリシー</a></nav>
-<footer>面談録音</footer>
+<p>インストールのあとの使い方は、<a href="../guide/">使い方と利用手順</a>をご覧ください。</p>
+
+
+<footer><a href="../privacy.html">プライバシーポリシー</a>　<a href="../legal.html">特定商取引法に基づく表記</a><br>面談録音</footer>
 </main>
+<script>
+// iPhoneアプリの「自分に送信」で届いたアドレス（最後に ?dl=1 が付いている）から開いたときは、
+// 「ダウンロード」を押さなくても、ダウンロードを開始する。?dl=1 の無いアドレスでは何もしない。
+(function () {
+  var params;
+  try { params = new URLSearchParams(location.search); } catch (e) { return; }
+  if (params.get("dl") !== "1") return;
+  var button = document.querySelector(".download a.button[href]");
+  var note = document.getElementById("dl-note");
+  if (!button || !note) return;
+  if (!/Windows NT/.test(navigator.userAgent || "")) {
+    note.textContent = "このページは、事業所のPC（Windows）で開いてください。「面談録音 PC」は Windows 用のソフトです。";
+    note.hidden = false;
+    return;
+  }
+  // 再読み込みしたときに、もう一度ダウンロードが始まらないように、?dl=1 を外しておく
+  try { history.replaceState(null, "", location.pathname); } catch (e) {}
+  note.textContent = "ダウンロードを開始しました。ブラウザーの右上を確認して、下の「インストール手順」のとおりに進めてください。開始されないときは、上の「ダウンロード」を押します。";
+  note.hidden = false;
+  window.setTimeout(function () { button.click(); }, 600);
+})();
+</script>
 </body>
 </html>

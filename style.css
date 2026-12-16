@@ -33,3 +33,43 @@ ol.steps li::before { content: counter(step); position: absolute; left: 0; top: 
 .btnlike { display: inline-block; padding: 2px 16px; border: 1px solid currentColor; border-radius: 3px; }
 .press { display: inline-block; padding: 2px 8px; border-radius: 8px; outline: 3px solid #ff9f0a; outline-offset: 1px; font-weight: 700; white-space: nowrap; }
 .press .n { display: inline-flex; align-items: center; justify-content: center; width: 1.5em; height: 1.5em; margin-right: 6px; border-radius: 50%; background: #ff9f0a; color: #1d1d1f; font-size: 0.8em; font-weight: 700; }
+
+/* ---- サイト共通のヘッダーと、紹介ページの部品（2026-12 追加） ---- */
+.site-head { border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: 0; z-index: 10; }
+.site-head .in { max-width: 960px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.site-head .brand { font-weight: 700; color: var(--text); text-decoration: none; font-size: 1.05rem; margin-right: auto; }
+.site-head nav { margin: 0; display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.95rem; }
+.site-head nav a { text-decoration: none; }
+.site-head nav a[aria-current="page"] { color: var(--text); font-weight: 700; }
+main.wide { max-width: 960px; }
+.hero { padding: 24px 0 8px; }
+.hero h1 { font-size: 2rem; line-height: 1.4; margin: 0 0 12px; }
+.hero .lead { font-size: 1.1rem; margin: 0 0 20px; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin: 8px 0 4px; }
+.button.secondary { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 16px 0; }
+.card { border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: var(--panel); }
+.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0; }
+.card .num { display: inline-flex; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; align-items: center; justify-content: center; margin-bottom: 8px; }
+figure { margin: 18px 0; }
+figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; display: block; }
+figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 6px; }
+.feature { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; align-items: center; margin: 28px 0; }
+.feature h3 { margin: 0 0 8px; font-size: 1.15rem; }
+@media (max-width: 720px) { .feature { grid-template-columns: 1fr; } .hero h1 { font-size: 1.6rem; } }
+.price { border: 2px solid var(--accent); border-radius: 16px; padding: 22px; text-align: center; max-width: 520px; margin: 16px auto; }
+.price .amount { font-size: 2.2rem; font-weight: 700; margin: 4px 0; }
+.price .amount small { font-size: 1rem; font-weight: 400; color: var(--muted); }
+.price .free { display: inline-block; background: #ff9f0a; color: #1d1d1f; font-weight: 700; padding: 2px 12px; border-radius: 999px; margin-bottom: 6px; }
+table.plain { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.97rem; }
+table.plain th, table.plain td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+table.plain th { background: var(--panel); width: 32%; font-weight: 600; }
+details.faq { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 8px 0; }
+details.faq summary { cursor: pointer; font-weight: 600; }
+details.faq p { margin: 8px 0 0; }
+.toc { border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; background: var(--panel); }
+.toc ol { margin: 0; padding-left: 1.4em; }
+.callout { border-left: 4px solid var(--accent); background: var(--panel); padding: 10px 14px; border-radius: 6px; margin: 12px 0; }
+.todo { background: #fff3b0; color: #5a4500; padding: 0 6px; border-radius: 4px; }
+@media (max-width: 720px) { .site-head { position: static; } }
