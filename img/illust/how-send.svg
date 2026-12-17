@@ -48,16 +48,4 @@
 </g>
 <path d="M164 150C186 108 214 104 236 124" fill="none" stroke="#3E9C82" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
 <path d="M228 112l9 13-15 2" fill="none" stroke="#3E9C82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<g>
-<rect x="166" y="114" width="26" height="22" rx="6" fill="#fff"/>
-<path d="M172 125h1M176 120v10M180 118v14M184 121v8M188 124v2" stroke="#1F6F5C" stroke-width="2.4" stroke-linecap="round"/>
-</g>
-<g>
-<circle cx="200" cy="66" r="27" fill="#fff"/>
-<g fill="none" stroke="#1F6F5C" stroke-width="4" stroke-linecap="round">
-<path d="M184 62a23 23 0 0 1 32 0"/>
-<path d="M190 69a14 14 0 0 1 20 0"/>
-</g>
-<circle cx="200" cy="77" r="3.6" fill="#1F6F5C"/>
-</g>
 </svg>
